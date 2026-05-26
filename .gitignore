@@ -1,0 +1,37 @@
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+.terraform.lock.hcl
+
+# Go
+bin/
+dist/
+*.exe
+*.test
+vendor/
+
+# Environment
+.env
+.env.local
+*.pem
+*.key
+credentials.json
+kubeconfig
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+.docker/
+
+# Logs
+*.log
+logs/
